@@ -1,0 +1,13 @@
+flowchart LR
+    device["Dispositivo Android (2.3+)"]
+    app["App PRIP (Omega)"]
+    wifi["Conectividad WiFi"]
+    red["Red Móvil TELCO"]
+    core["Servicios PRIP / Backend TELCO"]
+    factura["Sistemas de soporte / Facturación"]
+
+    device --> app
+    app --> wifi
+    app --> red
+    red --> core
+    core --> factura
